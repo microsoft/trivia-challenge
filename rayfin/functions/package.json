@@ -12,7 +12,7 @@
     "@azure/identity": "4.13.2",
     "@microsoft/fabric-user-data-functions": "1.36.0-alpha.1620",
     "csv-parse": "7.0.2",
-    "tedious": "19.2.2"
+    "tedious": "20.4.1"
   },
   "devDependencies": {
     "typescript": "5.9.3",
